@@ -373,5 +373,159 @@
     margin: 5px;
   }
 }
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 576px) {
+
+  /* NAVBAR */
+  .yumbook {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .search {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .signin {
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  /* CAROUSEL */
+  .carousel-item {
+    height: 280px;
+  }
+
+  .carousel-item img {
+    height: 280px;
+    object-fit: cover;
+  }
+
+  .image-text {
+    font-size: 24px;
+    top: 20%;
+    text-align: center;
+  }
+
+  .text1 {
+    font-size: 20px;
+    top: 30%;
+    text-align: center;
+  }
+
+  /* FIVE RATING DISHES */
+  .box {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .card {
+    margin-left: 0 !important;
+    width: 90% !important;
+  }
+
+  /* READ MORE ALIGN FIX */
+  .read {
+    margin-left: 0;
+    text-align: right;
+  }
+
+  /* IMAGE + TEXT CARDS */
+  .image1 {
+    width: 100%;
+    height: auto;
+  }
+
+  /* CONTENT SECTION */
+  .content {
+    margin: 20px 5%;
+  }
+
+  .paragraph {
+    font-size: 16px;
+  }
+
+  /* STATS BOX */
+  .box17 {
+    width: 90%;
+  }
+
+  /* TESTIMONIALS */
+  .testimonial-card {
+    width: 100%;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 30px 5%;
+  }
+}
+
+/* ================= TABLET RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .box {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: 45% !important;
+    margin-bottom: 20px;
+  }
+
+  .content {
+    margin: 30px 8%;
+  }
+
+  .image11 {
+    width: 300px;
+    height: auto;
+  }
+}
+/* footer ka CSS */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* 👇 YAHAN PASTE KARNA HAI (BOTTOM OF FILE) */
+
+/* ===== MOBILE DISH CARD FULL WIDTH FIX ===== */
+@media (max-width: 576px) {
+
+  .box {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .box .card {
+    width: 96% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .box .card img {
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .gujarti {
+    font-size: 22px;
+  }
+
+  .text2 {
+    font-size: 18px;
+  }
+
+  .icon {
+    font-size: 18px;
+  }
+}
 
 
